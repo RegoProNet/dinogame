@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dino Játék Oldal</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+/* Menü */
+.menu{
+background:#000;
+padding:15px;
+}
+
+.menu a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.menu a:hover{
+color:#00ffcc;
+}
+
+/* Doboz */
+.container{
+margin-top:30px;
+}
+
+/* Gomb */
+.gomb{
+background:#00ffcc;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+.gomb:hover{
+background:#00cc99;
+}
+
+/* Játék */
+.game{
+margin-top:20px;
+display:none;
+}
+
+iframe{
+border:none;
+width:800px;
+height:300px;
+}
+
+</style>
+
+<script>
+
+function startGame(){
+document.getElementById("game").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="menu">
+<a href="#">Főoldal</a>
+<a href="#">Játék</a>
+<a href="#">Kapcsolat</a>
+</div>
+
+<div class="container">
+
+<h1>🦖 Dino Gamer Oldal</h1>
+<p>Kattints a gombra a játék indításához!</p>
+
+<button class="gomb" onclick="startGame()">Játék indítása</button>
+
+<div class="game" id="game">
+
+<br>
+
+<iframe src="https://chromedino.com/"></iframe>
+
+</div>
+
+</div>
+
+</body>
+</html>
